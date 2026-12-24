@@ -1,0 +1,10 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.feefo.com/en-GB/reviews/riviera-travel"
+    }
+  ],
+  "sortBy": "newest",
+  "cutoffDate": "2026-12-21",
+  "maxReviewsPerMerchant": 50
+}

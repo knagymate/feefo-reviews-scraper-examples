@@ -1,0 +1,9 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.feefo.com/en-GB/reviews/riviera-travel"
+    }
+  ],
+  "onlyWithMedia": true,
+  "maxReviewsPerMerchant": 30
+}

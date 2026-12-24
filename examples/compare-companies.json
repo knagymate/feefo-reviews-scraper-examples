@@ -1,0 +1,12 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.feefo.com/en-GB/reviews/riviera-travel"
+    },
+    {
+      "url": "https://www.feefo.com/en-GB/reviews/kuoni"
+    }
+  ],
+  "sortBy": "newest",
+  "maxReviewsPerMerchant": 25
+}
